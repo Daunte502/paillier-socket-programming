@@ -1,0 +1,13 @@
+Client of Daunté Samuels
+Enter a prime between 211 and 281: Enter a prime between 229 and 307: Enter first integer (m1): Enter second integer (m2): Public key: n=48319, g=48320
+Sending: 100 Hello
+Received: 101 Hello
+Sending: 110 Key Setup 48319 48320
+Received: 111 Key Ack
+Sending: 120 Cipher 1464261480
+Received: 121 Cipher Ack
+Sending: 122 Cipher 2315052968
+Received: 125 HProduct 1938766875
+Decrypted sum: 102; expected (mod n): 102
+Sending: 200 OK
+Socket closed

@@ -1,0 +1,15 @@
+Server of Daunté Samuels
+Server listening on port 52087
+Client connected
+Received: 100 Hello
+Sending: 101 Hello
+Received: 110 Key Setup 48319 48320
+Sending: 111 Key Ack
+Received: 120 Cipher 1464261480
+Sending: 121 Cipher Ack
+Received: 122 Cipher 2315052968
+Computed (c1 * c2) mod n² = 1938766875
+Sending: 125 HProduct 1938766875
+Received: 200 OK
+Client verification: 200 OK
+Sockets closed
